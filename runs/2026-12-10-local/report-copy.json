@@ -1,0 +1,537 @@
+{
+ "verdict": "REFUSED",
+ "refusals": [
+  {
+   "code": "FIELD_IS_COPIES",
+   "why": "4 of 4 members are copies of the candidate (4 by label, 0 by behaviour)"
+  },
+  {
+   "code": "TOO_FEW_INDEPENDENT",
+   "why": "0 independent members, need 3"
+  }
+ ],
+ "delta": {
+  "mean": 0.0436,
+  "low95": 0.0036,
+  "high95": 0.0788
+ },
+ "candidate_mean": 0.4678,
+ "field_mean": 0.4242,
+ "scored": 30,
+ "unread": [],
+ "copies": {
+  "copy-1": "same model as the candidate",
+  "copy-2": "same model as the candidate",
+  "copy-3": "same model as the candidate",
+  "copy-4": "same model as the candidate"
+ },
+ "silent": [],
+ "self_agreement": 0.588,
+ "member_agreement": {
+  "copy-1": 0.6139,
+  "copy-2": 0.5556,
+  "copy-3": 0.6194,
+  "copy-4": 0.5718
+ },
+ "settings": {
+  "candidate": "candidate",
+  "field": [
+   "copy-*"
+  ],
+  "resamples": [
+   "resample-*"
+  ],
+  "scorer": "default",
+  "seed": 1,
+  "margin": 0.05,
+  "max_copy_share": 0.25,
+  "min_independent": 3,
+  "min_items": 20,
+  "max_unread_share": 0.1,
+  "max_silent_share": 0.25,
+  "max_self_agreement": 0.95,
+  "copy_tolerance": 0.05
+ },
+ "items": [
+  {
+   "item": "p01",
+   "candidate": 0.4,
+   "field": 0.3333,
+   "delta": 0.0667,
+   "parts": {
+    "consensus": 0.6667,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.5556,
+    "validity": 0.0,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p02",
+   "candidate": 0.55,
+   "field": 0.5,
+   "delta": 0.05,
+   "parts": {
+    "consensus": 0.9167,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.8333,
+    "validity": 0.0,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p03",
+   "candidate": 0.6333,
+   "field": 0.6,
+   "delta": 0.0333,
+   "parts": {
+    "consensus": 0.8333,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.7778,
+    "validity": 0.3333,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p04",
+   "candidate": 0.5,
+   "field": 0.4667,
+   "delta": 0.0333,
+   "parts": {
+    "consensus": 0.8333,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.7778,
+    "validity": 0.0,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p05",
+   "candidate": 0.35,
+   "field": 0.3667,
+   "delta": -0.0167,
+   "parts": {
+    "consensus": 0.5833,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.5556,
+    "validity": 0.0833,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p06",
+   "candidate": 0.45,
+   "field": 0.4,
+   "delta": 0.05,
+   "parts": {
+    "consensus": 0.75,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.6111,
+    "validity": 0.0833,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p07",
+   "candidate": 0.7167,
+   "field": 0.6,
+   "delta": 0.1167,
+   "parts": {
+    "consensus": 0.75,
+    "validity": 0.6667,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.6111,
+    "validity": 0.5833,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p08",
+   "candidate": 0.35,
+   "field": 0.2667,
+   "delta": 0.0833,
+   "parts": {
+    "consensus": 0.5833,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.3889,
+    "validity": 0.0833,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p09",
+   "candidate": 0.5833,
+   "field": 0.4,
+   "delta": 0.1833,
+   "parts": {
+    "consensus": 0.75,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.5556,
+    "validity": 0.1667,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p10",
+   "candidate": 0.3,
+   "field": 0.1667,
+   "delta": 0.1333,
+   "parts": {
+    "consensus": 0.5,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.2778,
+    "validity": 0.0,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p11",
+   "candidate": 0.4,
+   "field": 0.4333,
+   "delta": -0.0333,
+   "parts": {
+    "consensus": 0.6667,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.6667,
+    "validity": 0.0833,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p12",
+   "candidate": 0.35,
+   "field": 0.5,
+   "delta": -0.15,
+   "parts": {
+    "consensus": 0.5833,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.8333,
+    "validity": 0.0,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p13",
+   "candidate": 0.6333,
+   "field": 0.6,
+   "delta": 0.0333,
+   "parts": {
+    "consensus": 0.8333,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.7222,
+    "validity": 0.4167,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p14",
+   "candidate": 0.3,
+   "field": 0.3,
+   "delta": 0.0,
+   "parts": {
+    "consensus": 0.5,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.5,
+    "validity": 0.0,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p15",
+   "candidate": 0.5333,
+   "field": 0.4667,
+   "delta": 0.0667,
+   "parts": {
+    "consensus": 0.6667,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.5,
+    "validity": 0.4167,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p16",
+   "candidate": 0.45,
+   "field": 0.4333,
+   "delta": 0.0167,
+   "parts": {
+    "consensus": 0.75,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.6111,
+    "validity": 0.1667,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p17",
+   "candidate": 0.4,
+   "field": 0.3333,
+   "delta": 0.0667,
+   "parts": {
+    "consensus": 0.6667,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.5,
+    "validity": 0.0833,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p18",
+   "candidate": 0.45,
+   "field": 0.5,
+   "delta": -0.05,
+   "parts": {
+    "consensus": 0.75,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.8333,
+    "validity": 0.0,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p19",
+   "candidate": 0.4833,
+   "field": 0.2667,
+   "delta": 0.2167,
+   "parts": {
+    "consensus": 0.5833,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.3333,
+    "validity": 0.1667,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p20",
+   "candidate": 0.25,
+   "field": 0.3,
+   "delta": -0.05,
+   "parts": {
+    "consensus": 0.4167,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.4444,
+    "validity": 0.0833,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p21",
+   "candidate": 0.4,
+   "field": 0.3667,
+   "delta": 0.0333,
+   "parts": {
+    "consensus": 0.6667,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.6111,
+    "validity": 0.0,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p22",
+   "candidate": 0.3833,
+   "field": 0.4667,
+   "delta": -0.0833,
+   "parts": {
+    "consensus": 0.4167,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.6111,
+    "validity": 0.25,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p23",
+   "candidate": 0.5,
+   "field": 0.4,
+   "delta": 0.1,
+   "parts": {
+    "consensus": 0.8333,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.6667,
+    "validity": 0.0,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p24",
+   "candidate": 0.5833,
+   "field": 0.4,
+   "delta": 0.1833,
+   "parts": {
+    "consensus": 0.75,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.5556,
+    "validity": 0.1667,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p25",
+   "candidate": 0.35,
+   "field": 0.3,
+   "delta": 0.05,
+   "parts": {
+    "consensus": 0.5833,
+    "validity": 0.0,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.4444,
+    "validity": 0.0833,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p26",
+   "candidate": 0.5333,
+   "field": 0.8667,
+   "delta": -0.3333,
+   "parts": {
+    "consensus": 0.6667,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 1.0,
+    "validity": 0.6667,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p27",
+   "candidate": 0.4833,
+   "field": 0.3333,
+   "delta": 0.15,
+   "parts": {
+    "consensus": 0.5833,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.5556,
+    "validity": 0.0,
+    "diversity": 0.9722
+   }
+  },
+  {
+   "item": "p28",
+   "candidate": 0.6833,
+   "field": 0.6,
+   "delta": 0.0833,
+   "parts": {
+    "consensus": 0.9167,
+    "validity": 0.3333,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.8333,
+    "validity": 0.25,
+    "diversity": 1.0
+   }
+  },
+  {
+   "item": "p29",
+   "candidate": 0.6167,
+   "field": 0.4593,
+   "delta": 0.1574,
+   "parts": {
+    "consensus": 0.5833,
+    "validity": 0.6667,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.4444,
+    "validity": 0.5,
+    "diversity": 0.9722
+   }
+  },
+  {
+   "item": "p30",
+   "candidate": 0.4167,
+   "field": 0.3,
+   "delta": 0.1167,
+   "parts": {
+    "consensus": 0.25,
+    "validity": 0.6667,
+    "diversity": 1.0
+   },
+   "field_parts": {
+    "consensus": 0.3889,
+    "validity": 0.1667,
+    "diversity": 1.0
+   }
+  }
+ ]
+}

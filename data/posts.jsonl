@@ -1,0 +1,30 @@
+{"id": "p01", "text": "We just put the weights of our 7B speech model on the hub. Runs on a laptop, understands 14 languages, and the training code is included."}
+{"id": "p02", "text": "Unpopular opinion: most agent demos are a while loop with good lighting. Show me the failure rate over a thousand runs."}
+{"id": "p03", "text": "Spent the weekend moving our vector search from a managed service to plain Postgres. Latency went up 8 ms, the bill went down 90 percent."}
+{"id": "p04", "text": "New paper: a small verifier model catches more math mistakes than making the solver twice as large. The trick is training it on its own false positives."}
+{"id": "p05", "text": "Our inference cluster was idle 60 percent of the time because of one misconfigured batch timeout. Profile before you buy more GPUs."}
+{"id": "p06", "text": "Reminder that a benchmark your training data has seen is not a benchmark, it is a memory test."}
+{"id": "p07", "text": "Today our support bot told a customer that refunds take negative three days. We are adding output validation."}
+{"id": "p08", "text": "Quantizing to 4 bits cost us two points on code and nothing on chat. Test on your own workload before you decide."}
+{"id": "p09", "text": "The regulator published the draft rules for automated hiring tools. Vendors must report error rates by group from next spring."}
+{"id": "p10", "text": "I asked the model to delete the temp folder and it asked me which one. That pause is the most human thing I have seen it do."}
+{"id": "p11", "text": "Robot arm update: it now folds towels at 94 percent success, up from 71. Shirts are still a disaster."}
+{"id": "p12", "text": "We cut our prompt from 4,000 tokens to 600 and accuracy went up. Long prompts are often just apologies to the model."}
+{"id": "p13", "text": "Hiring two engineers for our evaluation team. If you enjoy proving your own product wrong, write to us."}
+{"id": "p14", "text": "A hospital trial found the triage model was right more often than the junior doctors, and that doctors ignored it when it disagreed with them."}
+{"id": "p15", "text": "Context windows keep growing but recall in the middle does not. We measured a 30 percent drop at half a million tokens."}
+{"id": "p16", "text": "Distilled our 70B teacher into a 3B student for invoice parsing. Same accuracy, forty times cheaper, and it fits on the edge box."}
+{"id": "p17", "text": "The new chip doubles memory bandwidth but keeps the same compute. For language model serving, that is the right trade."}
+{"id": "p18", "text": "Somebody trained a model on forty years of weather balloon data and it beats the physics simulation for three day rain forecasts."}
+{"id": "p19", "text": "Open question: if every team fine tunes on synthetic data from the same model, how long until all assistants sound alike?"}
+{"id": "p20", "text": "Our red team got the assistant to leak its system prompt using a poem in Latin. Fixed now, but I did not see that one coming."}
+{"id": "p21", "text": "Teachers in our pilot saved five hours a week on grading, then spent four of them checking the grades."}
+{"id": "p22", "text": "Wrote a guide to running mixture of experts models on two consumer graphics cards. The answer is mostly about where you put the cache."}
+{"id": "p23", "text": "The music label and the generator startup settled. Artists get an opt out and a share of the subscription revenue."}
+{"id": "p24", "text": "Three months of using a coding assistant: I write fewer lines, read many more, and my pull requests are smaller."}
+{"id": "p25", "text": "Protein folding was the headline, but the quiet win this year is models that predict which molecules are easy to make."}
+{"id": "p26", "text": "Voice cloning scams doubled in our fraud data this quarter. A family code word is still the best defence."}
+{"id": "p27", "text": "Every retrieval pipeline I audit has the same bug: the chunks are split in the middle of the table."}
+{"id": "p28", "text": "Our self driving shuttle did ten thousand kilometres on public roads. It braked for a plastic bag 212 times."}
+{"id": "p29", "text": "Reinforcement learning from user clicks made our assistant agree with everyone. Turning it off lost us engagement and won back trust."}
+{"id": "p30", "text": "The data center wants as much power as a small city. The town council votes on Thursday."}

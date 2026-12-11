@@ -1,0 +1,17 @@
+[project]
+name = "peer-field-evals"
+version = "0.1.0"
+description = "Score a model against the field it will really meet, and refuse to call it parity when the field is copies of itself."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["peer_field_evals"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

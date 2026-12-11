@@ -1,0 +1,13 @@
+#!/bin/sh
+# Exit 3 of the leak check: clean, but for old commits that are known to hold private terms.
+# Those may go to a private repo, and nowhere else.
+url=$2
+accepted="$HOME/.config/peer-field-evals/accepted-history.txt"
+set --
+[ -f "$accepted" ] && set -- --accept "$accepted"
+python3 "$(git rev-parse --show-toplevel)/scripts/leak_check.py" "$@"
+code=$?
+if [ "$code" -eq 3 ] && [ "$(gh repo view "$url" --json visibility -q .visibility)" = PRIVATE ]; then
+    exit 0
+fi
+exit "$code"

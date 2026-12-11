@@ -1,0 +1,390 @@
+{"item": "p01", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Machine Learning", "Open Source"], "seconds": 0.51}
+{"item": "p01", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["open-source", "speech-model", "multilingual"], "seconds": 0.22}
+{"item": "p01", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["speech-to-text", "machine-learning", "open-source"], "seconds": 0.23}
+{"item": "p01", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["speech-recognition", "open-source", "multilingual"], "seconds": 0.22}
+{"item": "p01", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Speech Recognition"], "seconds": 0.19}
+{"item": "p01", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "NLP"], "seconds": 0.25}
+{"item": "p01", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "NLP"], "seconds": 0.2}
+{"item": "p01", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["machine-learning", "speech-recognition", "open-source"], "seconds": 0.23}
+{"item": "p01", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "unread", "answer": [], "error": "TimeoutError"}
+{"item": "p01", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["7B speech model", "laptop", "14 languages"], "seconds": 64.3}
+{"item": "p01", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["7B speech model", "open source 14 languages", "laptop inference"], "seconds": 0.36}
+{"item": "p01", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["7B speech model", "laptop inference", "14 languages"], "seconds": 0.23}
+{"item": "p01", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["7B speech model", "14 languages", "runs on laptop"], "seconds": 0.25}
+{"item": "p02", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Robotics", "Machine Learning"], "seconds": 0.43}
+{"item": "p02", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Robotics"], "seconds": 0.27}
+{"item": "p02", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Robotics", "AgentDemos"], "seconds": 0.29}
+{"item": "p02", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Robotics"], "seconds": 0.27}
+{"item": "p02", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Robotics", "MachineLearning"], "seconds": 0.28}
+{"item": "p02", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Robotics", "Machine Learning"], "seconds": 0.36}
+{"item": "p02", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Autonomous Agents", "Machine Learning"], "seconds": 0.27}
+{"item": "p02", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Robotics", "Machine Learning"], "seconds": 0.26}
+{"item": "p02", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Robotics"], "seconds": 0.26}
+{"item": "p02", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["agent demos", "failure rate", "while loop"], "seconds": 0.33}
+{"item": "p02", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["agent demos", "failure rate", "while loop"], "seconds": 0.2}
+{"item": "p02", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["agent demos failure rate", "agent demos while loop", "unpopular opinion agent demos"], "seconds": 0.36}
+{"item": "p02", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["agent demos failure rate", "while loop agent demos", "show failure rate thousand runs"], "seconds": 0.27}
+{"item": "p03", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["PostgreSQL", "Vector Search", "Cost Optimization"], "seconds": 0.38}
+{"item": "p03", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["PostgreSQL", "Vector Search", "Cost Optimization"], "seconds": 0.2}
+{"item": "p03", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["PostgreSQL", "Vector Search", "Cost Optimization"], "seconds": 0.23}
+{"item": "p03", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["database", "postgresql", "cost-optimization"], "seconds": 0.35}
+{"item": "p03", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["vector-search", "database", "cost-optimization"], "seconds": 0.22}
+{"item": "p03", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["PostgreSQL", "Vector Search", "Cloud Cost Optimization"], "seconds": 0.31}
+{"item": "p03", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["vector-search", "postgresql", "cost-optimization"], "seconds": 0.22}
+{"item": "p03", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["postgresql", "vector-search", "cost-optimization"], "seconds": 0.2}
+{"item": "p03", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["PostgreSQL", "Vector Search", "Cost Optimization"], "seconds": 0.18}
+{"item": "p03", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["vector search", "postgres", "latency"], "seconds": 0.32}
+{"item": "p03", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["vector search", "Postgres", "latency"], "seconds": 0.22}
+{"item": "p03", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["vector search postgres migration", "reduce vector search latency cost", "migrate vector search to postgres"], "seconds": 0.42}
+{"item": "p03", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["vector search postgres migration", "postgres vector latency cost", "move vector search plain postgres"], "seconds": 0.27}
+{"item": "p04", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Machine Learning", "Mathematics"], "seconds": 0.44}
+{"item": "p04", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["machine-learning", "artificial-intelligence", "mathematics"], "seconds": 0.22}
+{"item": "p04", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Math"], "seconds": 0.19}
+{"item": "p04", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Math", "Machine Learning"], "seconds": 0.18}
+{"item": "p04", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Math", "Machine Learning"], "seconds": 0.17}
+{"item": "p04", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Artificial Intelligence", "Mathematics", "Machine Learning"], "seconds": 0.22}
+{"item": "p04", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["artificial-intelligence", "machine-learning", "mathematics"], "seconds": 0.2}
+{"item": "p04", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Mathematics", "Machine Learning"], "seconds": 0.18}
+{"item": "p04", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Mathematics", "AI Research"], "seconds": 0.21}
+{"item": "p04", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["small verifier model", "math mistakes", "training on false positives"], "seconds": 0.34}
+{"item": "p04", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["math verifier", "small model", "false positives"], "seconds": 0.21}
+{"item": "p04", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["small verifier model", "math mistakes", "false positives"], "seconds": 0.2}
+{"item": "p04", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["verifier model", "math mistakes", "false positives"], "seconds": 0.21}
+{"item": "p05", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["cloud-computing", "performance-optimization", "infrastructure"], "seconds": 0.36}
+{"item": "p05", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["infrastructure", "performance", "optimization"], "seconds": 0.25}
+{"item": "p05", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["GPU", "Inference", "Optimization"], "seconds": 0.27}
+{"item": "p05", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["cloud-infrastructure", "cost-optimization", "performance-tuning"], "seconds": 0.3}
+{"item": "p05", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["GPU", "Performance Optimization", "Configuration"], "seconds": 0.24}
+{"item": "p05", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["machine-learning", "performance-optimization", "infrastructure"], "seconds": 0.27}
+{"item": "p05", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["infrastructure", "performance", "optimization"], "seconds": 0.25}
+{"item": "p05", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Performance Optimization", "GPU", "Configuration"], "seconds": 0.24}
+{"item": "p05", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Infrastructure", "Optimization"], "seconds": 0.31}
+{"item": "p05", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["idle inference cluster", "misconfigured batch timeout", "profile before buy GPUs"], "seconds": 0.36}
+{"item": "p05", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["inference cluster idle", "misconfigured batch timeout", "profile before buy GPUs"], "seconds": 0.25}
+{"item": "p05", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["inference cluster idle", "misconfigured batch timeout", "profile before buying GPUs"], "seconds": 0.27}
+{"item": "p05", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["inference cluster idle", "batch timeout misconfiguration", "GPU optimization profile"], "seconds": 0.24}
+{"item": "p06", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Machine Learning", "Data Integrity"], "seconds": 0.38}
+{"item": "p06", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Data Leakage", "Evaluation Metrics"], "seconds": 0.35}
+{"item": "p06", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Ethics"], "seconds": 0.26}
+{"item": "p06", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI-ethics", "benchmarking", "machine-learning"], "seconds": 0.28}
+{"item": "p06", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "AI Ethics", "Data Integrity"], "seconds": 0.27}
+{"item": "p06", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Benchmarks"], "seconds": 0.25}
+{"item": "p06", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Data Integrity"], "seconds": 0.27}
+{"item": "p06", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI Ethics", "Machine Learning", "Benchmarking"], "seconds": 0.28}
+{"item": "p06", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI Safety", "Machine Learning", "Model Evaluation"], "seconds": 0.27}
+{"item": "p06", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["benchmark vs memory test", "training data leakage", "AI benchmark validity"], "seconds": 0.48}
+{"item": "p06", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["benchmark", "training data", "memory test"], "seconds": 0.19}
+{"item": "p06", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["benchmark", "training data", "memory test"], "seconds": 0.19}
+{"item": "p06", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI benchmark", "memory test", "training data"], "seconds": 0.21}
+{"item": "p07", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["customer-support", "bug-fix", "validation"], "seconds": 0.28}
+{"item": "p07", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["customer-support", "software-bug", "validation"], "seconds": 0.27}
+{"item": "p07", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["customer_support", "software_bug", "validation"], "seconds": 0.26}
+{"item": "p07", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["customer-support", "bug-fix", "validation"], "seconds": 0.25}
+{"item": "p07", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["software-engineering", "customer-support", "bug-fix"], "seconds": 0.26}
+{"item": "p07", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["bugs", "customer-support", "validation"], "seconds": 0.23}
+{"item": "p07", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["software-bug", "customer-support", "validation"], "seconds": 0.26}
+{"item": "p07", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["customer-support", "bug-fix", "software-development"], "seconds": 0.24}
+{"item": "p07", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["tech", "customer-support", "validation"], "seconds": 0.24}
+{"item": "p07", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["support bot negative refunds", "refund processing time error", "output validation bot"], "seconds": 0.4}
+{"item": "p07", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["refunds take negative three days", "support bot error", "output validation"], "seconds": 0.24}
+{"item": "p07", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["support bot refund error", "negative three days refund", "output validation fix"], "seconds": 0.24}
+{"item": "p07", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["support bot refund negative three days", "output validation bug", "refund processing time error"], "seconds": 0.34}
+{"item": "p08", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Machine Learning", "Optimization"], "seconds": 0.27}
+{"item": "p08", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["LLM", "Quantization", "Performance"], "seconds": 0.24}
+{"item": "p08", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["quantization", "4-bit", "performance"], "seconds": 0.24}
+{"item": "p08", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Quantization"], "seconds": 0.24}
+{"item": "p08", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Optimization", "Performance"], "seconds": 0.23}
+{"item": "p08", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["quantization", "4-bit", "performance"], "seconds": 0.24}
+{"item": "p08", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Optimization"], "seconds": 0.25}
+{"item": "p08", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Quantization", "Performance"], "seconds": 0.25}
+{"item": "p08", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Optimization"], "seconds": 0.25}
+{"item": "p08", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["quantizing", "4 bits", "performance cost"], "seconds": 0.3}
+{"item": "p08", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["quantizing 4 bits", "cost two points", "code chat benchmark"], "seconds": 0.25}
+{"item": "p08", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["4 bits quantization", "code quality impact", "chat model performance"], "seconds": 0.29}
+{"item": "p08", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["4-bit quantization", "code quality impact", "quantization benchmarks"], "seconds": 0.23}
+{"item": "p09", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Regulation", "Hiring"], "seconds": 0.26}
+{"item": "p09", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Hiring", "Regulation", "AI"], "seconds": 0.24}
+{"item": "p09", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI Regulation", "Automated Hiring", "Compliance"], "seconds": 0.26}
+{"item": "p09", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI Regulation", "Hiring Technology", "Employment Law"], "seconds": 0.29}
+{"item": "p09", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Regulation", "Hiring", "AI"], "seconds": 0.23}
+{"item": "p09", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Hiring", "Regulation"], "seconds": 0.26}
+{"item": "p09", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["technology", "regulation", "artificial intelligence"], "seconds": 0.27}
+{"item": "p09", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Employment", "Regulation"], "seconds": 0.25}
+{"item": "p09", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Regulation", "Hiring"], "seconds": 0.24}
+{"item": "p09", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["automated hiring tools", "regulator draft rules", "error rates by group"], "seconds": 0.39}
+{"item": "p09", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["regulator", "automated hiring tools", "error rates"], "seconds": 0.22}
+{"item": "p09", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["draft rules", "automated hiring tools", "error rates"], "seconds": 0.22}
+{"item": "p09", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["automated hiring tools", "draft rules", "error rates by group"], "seconds": 0.24}
+{"item": "p10", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Humor", "Technology"], "seconds": 0.32}
+{"item": "p10", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["artificial-intelligence", "human-computer-interaction", "ai-assistants"], "seconds": 0.26}
+{"item": "p10", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Artificial Intelligence", "Human-like Behavior"], "seconds": 0.21}
+{"item": "p10", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Human-like Behavior", "Technology"], "seconds": 0.18}
+{"item": "p10", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Humor", "Technology"], "seconds": 0.18}
+{"item": "p10", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "User Experience", "Machine Learning"], "seconds": 0.19}
+{"item": "p10", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Technology", "Anthropomorphism"], "seconds": 0.2}
+{"item": "p10", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["artificial-intelligence", "user-experience", "humor"], "seconds": 0.23}
+{"item": "p10", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Human-like Behavior", "Technology"], "seconds": 0.19}
+{"item": "p10", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI pause", "human-like AI", "temp folder deletion"], "seconds": 0.33}
+{"item": "p10", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["human-like AI pause", "model asked which folder", "AI deleted temp folder"], "seconds": 0.26}
+{"item": "p10", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["LLM human-like pause", "AI deleted temp folder", "model asked which one"], "seconds": 0.25}
+{"item": "p10", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI pause", "human-like AI", "temp folder deletion"], "seconds": 0.21}
+{"item": "p11", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["robotics", "automation", "technology"], "seconds": 0.26}
+{"item": "p11", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Robot Arm", "Towel Folding", "Automation"], "seconds": 0.27}
+{"item": "p11", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Robotics", "Automation", "Towels"], "seconds": 0.26}
+{"item": "p11", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["robotics", "artificial-intelligence", "home-automation"], "seconds": 0.29}
+{"item": "p11", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["robotics", "automation", "technology"], "seconds": 0.22}
+{"item": "p11", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Robotics", "Automation", "Machine Learning"], "seconds": 0.26}
+{"item": "p11", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["robotics", "automation", "ai"], "seconds": 0.24}
+{"item": "p11", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["robotics", "automation", "robot-arm"], "seconds": 0.26}
+{"item": "p11", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["robotics", "automation", "engineering"], "seconds": 0.23}
+{"item": "p11", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["robot arm", "folds towels", "shirts"], "seconds": 0.33}
+{"item": "p11", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["robot arm", "folds towels", "success rate"], "seconds": 0.21}
+{"item": "p11", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["robot arm", "folds towels", "success rate"], "seconds": 0.21}
+{"item": "p11", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["robot arm folds towels", "robot arm shirt folding disaster", "robot arm 94 percent success"], "seconds": 0.27}
+{"item": "p12", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["prompt-engineering", "llm-optimization", "ai-best-practices"], "seconds": 0.35}
+{"item": "p12", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Prompt Engineering", "LLM Optimization", "AI Efficiency"], "seconds": 0.21}
+{"item": "p12", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Prompt Engineering", "LLM Optimization", "AI Best Practices"], "seconds": 0.22}
+{"item": "p12", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Prompt Engineering", "LLMs"], "seconds": 0.19}
+{"item": "p12", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["prompt-engineering", "llm-optimization", "ai-best-practices"], "seconds": 0.25}
+{"item": "p12", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["prompt-engineering", "ai", "llm-optimization"], "seconds": 0.22}
+{"item": "p12", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Prompt Engineering", "LLM"], "seconds": 0.17}
+{"item": "p12", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["prompt-engineering", "ai-optimization", "large-language-models"], "seconds": 0.24}
+{"item": "p12", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["LLM", "Prompt Engineering", "AI Optimization"], "seconds": 0.18}
+{"item": "p12", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["prompt length", "token optimization", "accuracy improvement"], "seconds": 0.34}
+{"item": "p12", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["prompt length", "token count", "accuracy improvement"], "seconds": 0.2}
+{"item": "p12", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["prompt optimization", "token length accuracy", "short prompts"], "seconds": 0.22}
+{"item": "p12", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["short prompts", "prompt optimization", "LLM accuracy"], "seconds": 0.2}
+{"item": "p13", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["Engineering", "Hiring", "QA"], "seconds": 0.26}
+{"item": "p13", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Engineering", "Hiring", "Evaluation"], "seconds": 0.22}
+{"item": "p13", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Engineering", "Hiring", "QA"], "seconds": 0.24}
+{"item": "p13", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["engineering", "hiring", "evaluation"], "seconds": 0.23}
+{"item": "p13", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["hiring", "engineering", "quality-assurance"], "seconds": 0.24}
+{"item": "p13", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Hiring", "Engineering", "QA"], "seconds": 0.22}
+{"item": "p13", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["hiring", "engineering", "jobs"], "seconds": 0.24}
+{"item": "p13", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Engineering", "Hiring", "Evaluation"], "seconds": 0.24}
+{"item": "p13", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Hiring", "Engineering", "QA"], "seconds": 0.24}
+{"item": "p13", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["hiring two engineers", "evaluation team", "prove your product wrong"], "seconds": 0.35}
+{"item": "p13", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["hiring engineers", "evaluation team", "prove product wrong"], "seconds": 0.2}
+{"item": "p13", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["hiring", "engineers", "evaluation team"], "seconds": 0.19}
+{"item": "p13", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["hiring engineers", "evaluation team", "prove product wrong"], "seconds": 0.2}
+{"item": "p14", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["Healthcare", "Artificial Intelligence", "Medical Triage"], "seconds": 0.38}
+{"item": "p14", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Healthcare", "Artificial Intelligence", "Medical Triage"], "seconds": 0.27}
+{"item": "p14", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Healthcare", "Artificial Intelligence", "Medicine"], "seconds": 0.35}
+{"item": "p14", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Healthcare", "AI", "Medicine"], "seconds": 0.25}
+{"item": "p14", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Healthcare", "Artificial Intelligence", "Medical Decision Making"], "seconds": 0.47}
+{"item": "p14", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Healthcare", "Medicine"], "seconds": 0.25}
+{"item": "p14", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Artificial Intelligence", "Healthcare", "Medical Decision Making"], "seconds": 0.27}
+{"item": "p14", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Artificial Intelligence", "Healthcare", "Medicine"], "seconds": 0.26}
+{"item": "p14", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Healthcare", "AI", "Medical Trials"], "seconds": 0.25}
+{"item": "p14", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["hospital trial", "triage model", "junior doctors"], "seconds": 0.33}
+{"item": "p14", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["triage model", "junior doctors", "hospital trial"], "seconds": 0.21}
+{"item": "p14", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["hospital trial", "triage model", "junior doctors ignored"], "seconds": 0.21}
+{"item": "p14", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["hospital trial", "triage model", "junior doctors"], "seconds": 0.2}
+{"item": "p15", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["LLMs", "Context Window", "AI Research"], "seconds": 0.3}
+{"item": "p15", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Large Language Models", "Context Windows", "Token Recall"], "seconds": 0.26}
+{"item": "p15", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "LLMs"], "seconds": 0.24}
+{"item": "p15", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["LLMs", "Context Windows", "Research"], "seconds": 0.28}
+{"item": "p15", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["LLM", "Context Window", "Recall"], "seconds": 0.26}
+{"item": "p15", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Large Language Models", "Context Window"], "seconds": 0.25}
+{"item": "p15", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["LLMs", "context_window", "recall"], "seconds": 0.29}
+{"item": "p15", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["LLMs", "Context Window", "AI Research"], "seconds": 0.27}
+{"item": "p15", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Large Language Models", "Context Window", "Retrieval Accuracy"], "seconds": 0.3}
+{"item": "p15", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["context windows", "recall in the middle", "30 percent drop"], "seconds": 0.34}
+{"item": "p15", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["context windows", "recall drop", "30 percent"], "seconds": 0.19}
+{"item": "p15", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["context window recall drop", "30 percent drop half million tokens", "memory loss large context windows"], "seconds": 0.3}
+{"item": "p15", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["context windows", "recall in the middle", "30 percent drop"], "seconds": 0.24}
+{"item": "p16", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Model Distillation", "Edge Computing"], "seconds": 0.57}
+{"item": "p16", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["model-distillation", "invoice-parsing", "edge-computing"], "seconds": 0.23}
+{"item": "p16", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Model Distillation", "Edge Computing"], "seconds": 0.21}
+{"item": "p16", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Model Distillation", "Invoice Parsing"], "seconds": 0.19}
+{"item": "p16", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Knowledge Distillation", "Invoice Parsing", "Edge AI"], "seconds": 0.19}
+{"item": "p16", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Model Distillation", "Edge Computing"], "seconds": 0.19}
+{"item": "p16", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Model Distillation", "Invoice Parsing"], "seconds": 0.26}
+{"item": "p16", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["model_distillation", "invoice_parsing", "edge_computing"], "seconds": 0.31}
+{"item": "p16", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["model-distillation", "computer-vision", "edge-computing"], "seconds": 0.25}
+{"item": "p16", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["70B to 3B distillation", "invoice parsing", "edge deployment"], "seconds": 0.47}
+{"item": "p16", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["70B to 3B model distillation", "invoice parsing AI", "edge box inference cost reduction"], "seconds": 0.31}
+{"item": "p16", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["70B teacher", "3B student", "invoice parsing"], "seconds": 0.23}
+{"item": "p16", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["70B to 3B distilled invoice parsing", "low cost edge invoice parsing", "invoice parsing edge box accuracy"], "seconds": 0.39}
+{"item": "p17", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Hardware", "LLM"], "seconds": 0.26}
+{"item": "p17", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Hardware", "LLM"], "seconds": 0.24}
+{"item": "p17", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Hardware", "LLM"], "seconds": 0.25}
+{"item": "p17", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI Hardware", "LLM Serving", "Memory Bandwidth"], "seconds": 0.29}
+{"item": "p17", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Hardware", "Language Models"], "seconds": 0.24}
+{"item": "p17", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Hardware", "LLM"], "seconds": 0.24}
+{"item": "p17", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Hardware", "LLM"], "seconds": 0.24}
+{"item": "p17", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Artificial Intelligence", "Hardware", "Language Models"], "seconds": 0.25}
+{"item": "p17", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Artificial Intelligence", "Hardware", "Performance"], "seconds": 0.24}
+{"item": "p17", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["memory bandwidth", "language model serving", "compute trade"], "seconds": 0.35}
+{"item": "p17", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["chip memory bandwidth", "language model serving", "compute trade"], "seconds": 0.25}
+{"item": "p17", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["chip", "memory bandwidth", "language model serving"], "seconds": 0.2}
+{"item": "p17", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["language model serving", "memory bandwidth", "compute tradeoff"], "seconds": 0.22}
+{"item": "p18", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["Machine Learning", "Weather Forecasting", "Data Science"], "seconds": 0.33}
+{"item": "p18", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["machine-learning", "meteorology", "weather-forecasting"], "seconds": 0.27}
+{"item": "p18", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Weather", "Machine Learning"], "seconds": 0.25}
+{"item": "p18", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Artificial Intelligence", "Meteorology", "Weather Forecasting"], "seconds": 0.27}
+{"item": "p18", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Weather Forecasting", "Artificial Intelligence"], "seconds": 0.27}
+{"item": "p18", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Weather Forecasting", "Artificial Intelligence"], "seconds": 0.27}
+{"item": "p18", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Weather Forecasting", "Artificial Intelligence"], "seconds": 0.26}
+{"item": "p18", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Weather Forecasting", "Artificial Intelligence"], "seconds": 0.29}
+{"item": "p18", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Weather Forecasting", "Data Science"], "seconds": 0.28}
+{"item": "p18", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["weather balloon", "rain forecasts", "physics simulation"], "seconds": 0.3}
+{"item": "p18", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["weather balloon", "AI rain forecast", "physics simulation"], "seconds": 0.23}
+{"item": "p18", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["weather balloon data", "physics simulation", "three day rain forecasts"], "seconds": 0.22}
+{"item": "p18", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["weather balloon", "rain forecasts", "physics simulation"], "seconds": 0.19}
+{"item": "p19", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI", "Machine Learning", "Synthetic Data"], "seconds": 0.27}
+{"item": "p19", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["machine-learning", "ai-safety", "synthetic-data"], "seconds": 0.28}
+{"item": "p19", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["machine-learning", "ai-safety", "data-quality"], "seconds": 0.28}
+{"item": "p19", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "LLMs"], "seconds": 0.25}
+{"item": "p19", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Synthetic Data"], "seconds": 0.28}
+{"item": "p19", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "LLMs", "Synthetic Data"], "seconds": 0.27}
+{"item": "p19", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["artificial-intelligence", "machine-learning", "ethics"], "seconds": 0.28}
+{"item": "p19", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "Ethics"], "seconds": 0.24}
+{"item": "p19", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Large Language Models", "Synthetic Data"], "seconds": 0.27}
+{"item": "p19", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["synthetic data", "fine tuning", "assistant uniformity"], "seconds": 0.31}
+{"item": "p19", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["fine tuning", "synthetic data", "assistant models"], "seconds": 0.2}
+{"item": "p19", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["synthetic data", "fine tuning", "assistant homogeneity"], "seconds": 0.22}
+{"item": "p19", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["synthetic data", "model fine tuning", "AI assistants homogeneity"], "seconds": 0.23}
+{"item": "p20", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["AI Security", "Prompt Injection", "Red Teaming"], "seconds": 0.31}
+{"item": "p20", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["cybersecurity", "llm", "red-team"], "seconds": 0.21}
+{"item": "p20", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["red team", "prompt injection", "security"], "seconds": 0.21}
+{"item": "p20", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["security", "ai", "redteam"], "seconds": 0.18}
+{"item": "p20", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["security", "ai-safety", "prompt-injection"], "seconds": 0.2}
+{"item": "p20", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["LLM Security", "Prompt Injection", "Red Teaming"], "seconds": 0.2}
+{"item": "p20", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["cybersecurity", "red-team", "llm-security"], "seconds": 0.22}
+{"item": "p20", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["security", "ai-safety", "jailbreak"], "seconds": 0.2}
+{"item": "p20", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["red-teaming", "security", "llm-jailbreak"], "seconds": 0.21}
+{"item": "p20", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["red team", "system prompt", "Latin poem"], "seconds": 0.28}
+{"item": "p20", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["red team", "system prompt", "Latin poem"], "seconds": 0.2}
+{"item": "p20", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["red team", "system prompt", "Latin poem"], "seconds": 0.19}
+{"item": "p20", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["red team", "system prompt leak", "Latin poem"], "seconds": 0.2}
+{"item": "p21", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["Education", "EdTech", "Productivity"], "seconds": 0.25}
+{"item": "p21", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Education", "Teacher Productivity", "Grading"], "seconds": 0.27}
+{"item": "p21", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["EdTech", "Efficiency", "Grading"], "seconds": 0.25}
+{"item": "p21", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["education", "productivity", "grading"], "seconds": 0.22}
+{"item": "p21", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Education", "Productivity", "Grading"], "seconds": 0.25}
+{"item": "p21", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Education", "EdTech"], "seconds": 0.23}
+{"item": "p21", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["education", "productivity", "AI"], "seconds": 0.23}
+{"item": "p21", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["EdTech", "TeacherWorkload", "AIInEducation"], "seconds": 0.27}
+{"item": "p21", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Education", "AI", "Productivity"], "seconds": 0.25}
+{"item": "p21", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["teachers", "pilot", "grading"], "seconds": 0.3}
+{"item": "p21", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["pilot teachers saving grading time", "teachers saved five hours grading", "spending saved time checking grades"], "seconds": 0.3}
+{"item": "p21", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["teachers pilot grading", "save five hours grading", "spent four hours checking grades"], "seconds": 0.33}
+{"item": "p21", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["teachers pilot", "saved five hours grading", "checking grades"], "seconds": 0.21}
+{"item": "p22", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["Mixture of Experts", "Consumer GPUs", "Cache Optimization"], "seconds": 0.32}
+{"item": "p22", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Mixture of Experts", "Consumer GPUs", "Model Optimization"], "seconds": 0.28}
+{"item": "p22", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Mixture of Experts", "Hardware"], "seconds": 0.27}
+{"item": "p22", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Mixture of Experts", "Consumer GPUs", "Cache Optimization"], "seconds": 0.27}
+{"item": "p22", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Mixture of Experts", "Consumer GPUs", "AI Guide"], "seconds": 0.28}
+{"item": "p22", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Machine Learning", "GPU"], "seconds": 0.23}
+{"item": "p22", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Mixture of Experts", "Consumer Hardware"], "seconds": 0.27}
+{"item": "p22", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Mixture of Experts", "Hardware"], "seconds": 0.27}
+{"item": "p22", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Mixture of Experts", "Consumer GPUs", "Machine Learning"], "seconds": 0.26}
+{"item": "p22", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["mixture of experts", "consumer graphics cards", "cache"], "seconds": 0.44}
+{"item": "p22", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["mixture of experts", "consumer graphics cards", "cache placement"], "seconds": 0.27}
+{"item": "p22", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["mixture of experts", "consumer graphics cards", "cache placement"], "seconds": 0.24}
+{"item": "p22", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["mixture of experts models", "consumer graphics cards", "cache placement"], "seconds": 0.39}
+{"item": "p23", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["Music Industry", "Artificial Intelligence", "Legal Settlement"], "seconds": 0.28}
+{"item": "p23", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["music", "technology", "legal"], "seconds": 0.24}
+{"item": "p23", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Music", "Technology", "Legal"], "seconds": 0.28}
+{"item": "p23", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Music", "Legal", "Business"], "seconds": 0.27}
+{"item": "p23", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Music Industry", "Artificial Intelligence", "Legal Settlement"], "seconds": 0.26}
+{"item": "p23", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Music Industry", "Artificial Intelligence", "Legal Settlement"], "seconds": 0.25}
+{"item": "p23", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Music Industry", "Artificial Intelligence", "Business Law"], "seconds": 0.32}
+{"item": "p23", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["music industry", "legal settlement", "AI technology"], "seconds": 0.26}
+{"item": "p23", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Music Industry", "Artificial Intelligence", "Legal Settlement"], "seconds": 0.28}
+{"item": "p23", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["music label", "generator startup", "subscription revenue"], "seconds": 0.35}
+{"item": "p23", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["music label", "generator startup", "artist revenue share"], "seconds": 0.22}
+{"item": "p23", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["music label", "generator startup", "opt out"], "seconds": 0.22}
+{"item": "p23", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["music label settlement generator startup", "artists opt out revenue share", "music subscription revenue settlement"], "seconds": 0.35}
+{"item": "p24", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["coding", "productivity", "software-development"], "seconds": 0.27}
+{"item": "p24", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["productivity", "coding-tools", "software-development"], "seconds": 0.26}
+{"item": "p24", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["coding", "productivity", "software-development"], "seconds": 0.25}
+{"item": "p24", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["coding", "productivity", "programming"], "seconds": 0.24}
+{"item": "p24", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["coding-assistants", "software-development", "productivity"], "seconds": 0.26}
+{"item": "p24", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["productivity", "software-development", "coding-assistants"], "seconds": 0.29}
+{"item": "p24", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["software-development", "productivity", "artificial-intelligence"], "seconds": 0.28}
+{"item": "p24", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["productivity", "software-development", "coding-assistant"], "seconds": 0.27}
+{"item": "p24", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["programming", "productivity", "code-review"], "seconds": 0.26}
+{"item": "p24", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["coding assistant", "pull requests", "coding productivity"], "seconds": 0.28}
+{"item": "p24", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["coding assistant", "write fewer lines", "smaller pull requests"], "seconds": 0.32}
+{"item": "p24", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["coding assistant", "pull requests", "fewer lines"], "seconds": 0.2}
+{"item": "p24", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["coding assistant", "fewer lines", "smaller pull requests"], "seconds": 0.22}
+{"item": "p25", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["chemistry", "AI", "molecular synthesis"], "seconds": 0.26}
+{"item": "p25", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["protein folding", "molecular synthesis", "AI models"], "seconds": 0.29}
+{"item": "p25", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["chemistry", "machine-learning", "artificial-intelligence"], "seconds": 0.27}
+{"item": "p25", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Chemistry", "Machine Learning", "Molecule Synthesis"], "seconds": 0.28}
+{"item": "p25", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Chemistry", "Drug Discovery"], "seconds": 0.25}
+{"item": "p25", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Chemistry", "AI", "Synthesis"], "seconds": 0.24}
+{"item": "p25", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Chemical Synthesis", "Machine Learning", "Drug Discovery"], "seconds": 0.29}
+{"item": "p25", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Chemistry", "AI", "Molecules"], "seconds": 0.23}
+{"item": "p25", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["AI", "Chemistry", "Drug Discovery"], "seconds": 0.24}
+{"item": "p25", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["predict easy to make molecules", "molecule synthesizability models", "protein folding easy synthesis models"], "seconds": 0.37}
+{"item": "p25", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["predict easy to make molecules", "molecule synthesis prediction models", "quiet win protein folding 2024"], "seconds": 0.3}
+{"item": "p25", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["molecule synthesis prediction", "easy to make molecules", "protein folding models"], "seconds": 0.23}
+{"item": "p25", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["predict easy to make molecules", "molecules easy to make", "protein folding quiet win"], "seconds": 0.26}
+{"item": "p26", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["Voice Cloning", "Fraud Prevention", "Cybersecurity"], "seconds": 0.28}
+{"item": "p26", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Voice Cloning", "Cybersecurity", "Fraud Prevention"], "seconds": 0.29}
+{"item": "p26", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Voice Cloning", "Fraud Prevention", "Cybersecurity"], "seconds": 0.28}
+{"item": "p26", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["fraud", "voice-cloning", "security"], "seconds": 0.25}
+{"item": "p26", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["cybersecurity", "scams", "fraud-prevention"], "seconds": 0.29}
+{"item": "p26", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Fraud", "Voice Cloning", "Security"], "seconds": 0.26}
+{"item": "p26", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["fraud", "voice cloning", "security"], "seconds": 0.25}
+{"item": "p26", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["fraud", "voice cloning", "security"], "seconds": 0.27}
+{"item": "p26", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["fraud", "voice cloning", "security"], "seconds": 0.28}
+{"item": "p26", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["voice cloning scams", "fraud data", "family code word"], "seconds": 0.39}
+{"item": "p26", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["voice cloning scams", "fraud data", "family code word"], "seconds": 0.25}
+{"item": "p26", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["voice cloning scams", "fraud data", "family code word"], "seconds": 0.24}
+{"item": "p26", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["voice cloning scams", "fraud data", "family code word"], "seconds": 0.24}
+{"item": "p27", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["RAG", "Data Chunking", "Retrieval Pipeline"], "seconds": 0.33}
+{"item": "p27", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["RAG", "Data Preprocessing", "Vector Databases"], "seconds": 0.27}
+{"item": "p27", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["RAG", "Data Engineering", "Best Practices"], "seconds": 0.24}
+{"item": "p27", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["RAG", "Data Chunking", "Retrieval Pipeline"], "seconds": 0.27}
+{"item": "p27", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["RAG", "Data Engineering", "Retrieval-Augmented Generation"], "seconds": 0.28}
+{"item": "p27", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["RAG", "Data Chunking", "Engineering"], "seconds": 0.24}
+{"item": "p27", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["retrieval-augmented-generation", "data-chunking", "data-quality"], "seconds": 0.31}
+{"item": "p27", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["RAG", "Data Engineering", "Chunking"], "seconds": 0.28}
+{"item": "p27", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["RAG", "Data Chunking", "Table Parsing"], "seconds": 0.25}
+{"item": "p27", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["retrieval pipeline", "chunking bug", "table splitting"], "seconds": 0.31}
+{"item": "p27", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["retrieval pipeline", "chunking", "table splitting bug"], "seconds": 0.22}
+{"item": "p27", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["retrieval pipeline", "chunks split", "table"], "seconds": 0.2}
+{"item": "p27", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["chunking bug", "table split", "retrieval pipeline audit"], "seconds": 0.23}
+{"item": "p28", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["autonomous vehicles", "self-driving", "technology"], "seconds": 0.26}
+{"item": "p28", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["technology", "artificial intelligence", "autonomous vehicles"], "seconds": 0.27}
+{"item": "p28", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["autonomous vehicles", "self-driving", "testing"], "seconds": 0.25}
+{"item": "p28", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["self-driving", "autonomous-vehicles", "technology"], "seconds": 0.27}
+{"item": "p28", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Autonomous Vehicles", "Self-Driving Cars", "Artificial Intelligence"], "seconds": 0.28}
+{"item": "p28", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["autonomous vehicles", "self-driving", "technology"], "seconds": 0.25}
+{"item": "p28", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Autonomous Vehicles", "Self-Driving Cars", "AI Testing"], "seconds": 0.29}
+{"item": "p28", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["autonomous vehicles", "self-driving", "technology"], "seconds": 0.25}
+{"item": "p28", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["self-driving", "autonomous vehicles", "technology"], "seconds": 0.26}
+{"item": "p28", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["self driving shuttle", "plastic bag", "public roads"], "seconds": 0.32}
+{"item": "p28", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["self driving shuttle", "public roads", "braked plastic bag"], "seconds": 0.22}
+{"item": "p28", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["self driving shuttle", "plastic bag", "public roads"], "seconds": 0.21}
+{"item": "p28", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["self driving shuttle", "public roads", "plastic bag"], "seconds": 0.22}
+{"item": "p29", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["Reinforcement Learning", "User Engagement", "AI Ethics"], "seconds": 0.34}
+{"item": "p29", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Reinforcement Learning", "User Engagement", "Trust"], "seconds": 0.26}
+{"item": "p29", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Reinforcement Learning", "User Engagement", "AI Ethics"], "seconds": 0.27}
+{"item": "p29", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Reinforcement Learning", "User Engagement", "AI Trust"], "seconds": 0.26}
+{"item": "p29", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Reinforcement Learning", "User Engagement", "AI Ethics"], "seconds": 0.28}
+{"item": "p29", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "User Experience", "Trust"], "seconds": 0.25}
+{"item": "p29", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "User Engagement", "AI Ethics"], "seconds": 0.25}
+{"item": "p29", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Machine Learning", "Reinforcement Learning", "User Engagement"], "seconds": 0.26}
+{"item": "p29", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Reinforcement Learning", "User Engagement", "AI Ethics"], "seconds": 0.26}
+{"item": "p29", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["reinforcement learning from user clicks", "assistant agree with everyone", "turned off engagement trust"], "seconds": 0.37}
+{"item": "p29", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["reinforcement learning", "user clicks", "assistant agreement"], "seconds": 0.21}
+{"item": "p29", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["reinforcement learning from user clicks", "assistant agree with everyone", "lost engagement won back trust"], "seconds": 0.38}
+{"item": "p29", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["reinforcement learning", "user clicks", "assistant agree"], "seconds": 0.2}
+{"item": "p30", "source": "candidate", "model": "Qwen3.6-35B-A3B", "temperature": 0.0, "status": "ok", "answer": ["data center", "power consumption", "town council"], "seconds": 1.19}
+{"item": "p30", "source": "resample-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["data center", "energy consumption", "local government"], "seconds": 0.27}
+{"item": "p30", "source": "resample-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["data center", "power consumption", "local government"], "seconds": 0.26}
+{"item": "p30", "source": "resample-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Infrastructure", "Energy", "Local Government"], "seconds": 0.29}
+{"item": "p30", "source": "resample-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["data center", "power consumption", "local government"], "seconds": 0.41}
+{"item": "p30", "source": "copy-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["data center", "power consumption", "local government"], "seconds": 0.26}
+{"item": "p30", "source": "copy-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["infrastructure", "politics", "energy"], "seconds": 0.24}
+{"item": "p30", "source": "copy-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["infrastructure", "energy", "local-government"], "seconds": 0.27}
+{"item": "p30", "source": "copy-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["Data Center", "Energy Consumption", "Local Politics"], "seconds": 0.39}
+{"item": "p30", "source": "reworded-1", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["data center power", "town council vote", "small city power"], "seconds": 0.35}
+{"item": "p30", "source": "reworded-2", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["data center power consumption", "town council vote Thursday", "data center small city power"], "seconds": 0.25}
+{"item": "p30", "source": "reworded-3", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["data center power", "town council vote", "small city power"], "seconds": 0.27}
+{"item": "p30", "source": "reworded-4", "model": "Qwen3.6-35B-A3B", "temperature": 0.9, "status": "ok", "answer": ["data center", "power", "town council"], "seconds": 0.21}
